@@ -170,7 +170,7 @@ From building Tamil-first language technology to experimenting with personalized
 | Sep 2026 | 32 |
 | Oct 2026 | 33 |
 | Nov 2026 | 34 |
-| Dec 2026 | 0 |
+| Dec 2026 | 3 |
 
 #### Contributions by weekday
 
@@ -178,7 +178,7 @@ From building Tamil-first language technology to experimenting with personalized
 | :-- | --: |
 | Sun | 31 |
 | Mon | 48 |
-| Tue | 48 |
+| Tue | 51 |
 | Wed | 17 |
 | Thu | 7 |
 | Fri | 43 |
@@ -188,8 +188,8 @@ From building Tamil-first language technology to experimenting with personalized
 
 | Type | Count |
 | :-- | --: |
-| Commits | 214 |
-| Pull Requests | 6 |
+| Commits | 216 |
+| Pull Requests | 7 |
 | Issues | 0 |
 | Repositories created | 13 |
 
@@ -222,7 +222,7 @@ From building Tamil-first language technology to experimenting with personalized
 <h3 align="center">ðŸ“ˆ &nbsp;ACTIVITY TIMELINE</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ajeem-suban&bg_color=0A0A0B&color=E6EDF3&line=E01B24&point=FF4C4C&area=true&area_color=E01B24&hide_border=true&radius=8&custom_title=Commits%20Over%20Time" alt="Activity graph" />
+  <img src="./assets/cards/activity-timeline.svg" width="100%" alt="Activity graph" />
 </p>
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />

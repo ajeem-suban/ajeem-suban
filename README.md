@@ -1,13 +1,13 @@
-﻿<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• COVER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══════════════════════ COVER ═══════════════════════ -->
 
 <p align="center">
-  <img src="./assets/cover.webp" alt="AJEEM.S â€” AI & Data Science Developer" width="100%">
+  <img src="./assets/cover.webp" alt="AJEEM.S — AI & Data Science Developer" width="100%">
 </p>
 
 <h1 align="center">AJEEM.S</h1>
 
 <p align="center">
-  <code>AI & DATA SCIENCE DEVELOPER</code> &nbsp;Â·&nbsp; <code>AI/ML ENGINEER</code> &nbsp;Â·&nbsp; <code>NLP & INTELLIGENT SYSTEMS</code>
+  <code>AI & DATA SCIENCE DEVELOPER</code> &nbsp;·&nbsp; <code>AI/ML ENGINEER</code> &nbsp;·&nbsp; <code>NLP & INTELLIGENT SYSTEMS</code>
 </p>
 
 <p align="center">
@@ -32,13 +32,13 @@
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CASE FILE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══════════════════════ CASE FILE ═══════════════════════ -->
 
-<h2 align="center">ðŸ©¸ &nbsp;CASE FILE #001 â€” THE DEVELOPER</h2>
+<h2 align="center">🩸 &nbsp;CASE FILE #001 — THE DEVELOPER</h2>
 
 <img align="right" src="./assets/profile-photo.png" width="215" alt="AJEEM.S profile photo" />
 
-**Subject:** AJEEM.S &nbsp;Â·&nbsp; **Status:** `BUILDING`
+**Subject:** AJEEM.S &nbsp;·&nbsp; **Status:** `BUILDING`
 
 A third-year **Artificial Intelligence & Data Science** undergraduate at Dhanalakshmi Srinivasan University, India.
 
@@ -47,12 +47,12 @@ I build practical AI systems that combine machine learning, natural language pro
 My work focuses on solving real-world problems through independent experimentation, system design, and continuous evaluation.
 ```
 
-> AI / ML ........ Python Â· PyTorch Â· Machine Learning
-> NLP ............ Tamil NLP Â· RAG Â· OCR Â· Embeddings
-> Backend ........ FastAPI Â· Flask Â· REST APIs
-> Data ........... Data Science Â· ChromaDB Â· SQLite
-> AI Systems ..... Local AI Â· LLMs Â· Intelligent Agents
-> Investigating .. AI engineering Â· MLOps Â· Model evaluation
+> AI / ML ........ Python · PyTorch · Machine Learning
+> NLP ............ Tamil NLP · RAG · OCR · Embeddings
+> Backend ........ FastAPI · Flask · REST APIs
+> Data ........... Data Science · ChromaDB · SQLite
+> AI Systems ..... Local AI · LLMs · Intelligent Agents
+> Investigating .. AI engineering · MLOps · Model evaluation
 
 ```
 
@@ -64,9 +64,9 @@ From building Tamil-first language technology to experimenting with personalized
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• TOOLS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══════════════════════ TOOLS ═══════════════════════ -->
 
-<h2 align="center">ðŸ”ª &nbsp;THE TOOL KIT</h2>
+<h2 align="center">🔪 &nbsp;THE TOOL KIT</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark" alt="AI and ML stack" />
@@ -88,9 +88,9 @@ From building Tamil-first language technology to experimenting with personalized
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FORENSICS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══════════════════════ FORENSICS ═══════════════════════ -->
 
-<h2 align="center">ðŸ”¬ &nbsp;FORENSIC REPORT</h2>
+<h2 align="center">🔬 &nbsp;FORENSIC REPORT</h2>
 
 <p align="center"><i>A technical snapshot of my GitHub activity, repository distribution, programming languages, and development consistency.</i></p>
 
@@ -106,7 +106,7 @@ From building Tamil-first language technology to experimenting with personalized
   <img src="./assets/cards/chart-donut.svg" width="49%" alt="Contribution mix" />
 </p>
 
-<h3 align="center">ðŸ“‰ &nbsp;VOLUME ANALYSIS</h3>
+<h3 align="center">📉 &nbsp;VOLUME ANALYSIS</h3>
 
 <p align="center"><i>Repository activity and contribution patterns, generated from GitHub data.</i></p>
 
@@ -122,7 +122,7 @@ From building Tamil-first language technology to experimenting with personalized
   <img src="./assets/cards/heatmap.svg" width="100%" alt="Contribution heatmap" />
 </p>
 
-<h3 align="center">ðŸŒ &nbsp;FIELD WORK â€” UPSTREAM CONTRIBUTIONS</h3>
+<h3 align="center">🌍 &nbsp;FIELD WORK — UPSTREAM CONTRIBUTIONS</h3>
 
 <p align="center"><i>Open-source contributions and collaborative engineering activity.</i></p>
 
@@ -135,7 +135,7 @@ From building Tamil-first language technology to experimenting with personalized
 </p>
 
 <details>
-<summary><b>ðŸ”Ž &nbsp;OPEN THE FULL EVIDENCE LOG</b> â€” repository and contribution details</summary>
+<summary><b>🔎 &nbsp;OPEN THE FULL EVIDENCE LOG</b> — repository and contribution details</summary>
 
 <br clear="all"/>
 
@@ -181,8 +181,8 @@ From building Tamil-first language technology to experimenting with personalized
 | Tue | 51 |
 | Wed | 17 |
 | Thu | 7 |
-| Fri | 43 |
-| Sat | 40 |
+| Fri | 44 |
+| Sat | 39 |
 
 #### Contribution mix
 
@@ -219,7 +219,7 @@ From building Tamil-first language technology to experimenting with personalized
 
 </details>
 
-<h3 align="center">ðŸ“ˆ &nbsp;ACTIVITY TIMELINE</h3>
+<h3 align="center">📈 &nbsp;ACTIVITY TIMELINE</h3>
 
 <p align="center">
   <img src="./assets/cards/activity-timeline.svg" width="100%" alt="Activity graph" />
@@ -227,59 +227,59 @@ From building Tamil-first language technology to experimenting with personalized
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• EVIDENCE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══════════════════════ EVIDENCE ═══════════════════════ -->
 
-<h2 align="center">ðŸ“ &nbsp;EVIDENCE â€” SELECTED WORK</h2>
+<h2 align="center">📁 &nbsp;EVIDENCE — SELECTED WORK</h2>
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h4>ðŸŒ &nbsp;TAMIL-AI.ME</h4>
+      <h4>🌐 &nbsp;TAMIL-AI.ME</h4>
       <p>Tamil-first AI platform combining NLP, retrieval-augmented generation, translation, and historical Tamil inscription OCR.</p>
       <sub><code>Python</code> <code>Indic NLP</code> <code>RAG</code> <code>ChromaDB</code></sub>
       <br/><br/>
       <a href="https://tamil-ai.me">Explore Project</a>
     </td>
     <td width="50%" valign="top">
-      <h4>ðŸ§¬ &nbsp;CULLINAN-AI</h4>
+      <h4>🧬 &nbsp;CULLINAN-AI</h4>
       <p>Personal AI system combining facial recognition and personalized image generation using identity-focused LoRA training.</p>
       <sub><code>Python</code> <code>InsightFace</code> <code>PyTorch</code> <code>LoRA</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>ðŸ§  &nbsp;SECRAIN</h4>
+      <h4>🧠 &nbsp;SECRAIN</h4>
       <p>Local-first AI second brain designed for personal knowledge management, retrieval, and intelligent information access.</p>
       <sub><code>FastAPI</code> <code>React</code> <code>SQLite</code> <code>ChromaDB</code></sub>
       <br/><br/>
       <a href="https://github.com/ajeem-suban/SECRAIN">Explore Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h4>ðŸ“š &nbsp;THOTH</h4>
+      <h4>📚 &nbsp;THOTH</h4>
       <p>Automated knowledge and learning bot delivering structured daily educational content through Telegram.</p>
       <sub><code>Python</code> <code>Telegram API</code> <code>Wikipedia</code> <code>Wikidata</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>âš¡ &nbsp;TITAN</h4>
+      <h4>⚡ &nbsp;TITAN</h4>
       <p>Personal AI workspace exploring intelligent assistance and a unified interaction experience.</p>
       <sub><code>Python</code> <code>LLMs</code> <code>AI Agents</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>ðŸ”® &nbsp;VCH-AGENT</h4>
+      <h4>🔮 &nbsp;VCH-AGENT</h4>
       <p>Predictive content intelligence project exploring AI-assisted content analysis and decision-making.</p>
       <sub><code>Python</code> <code>Machine Learning</code> <code>AI Agents</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>ðŸ›¡ï¸ &nbsp;ROGERS</h4>
+      <h4>🛡️ &nbsp;ROGERS</h4>
       <p>Software project focused on building practical intelligent applications and engineering solutions.</p>
       <sub><code>Python</code> <code>Software Engineering</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>ðŸš¨ &nbsp;AIRES</h4>
+      <h4>🚨 &nbsp;AIRES</h4>
       <p>AI-based emergency dispatch prototype exploring intelligent emergency-response workflows.</p>
       <sub><code>Python</code> <code>AI</code> <code>Predictive Systems</code></sub>
     </td>
@@ -288,13 +288,13 @@ From building Tamil-first language technology to experimenting with personalized
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• ARCADE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══════════════════════ ARCADE ═══════════════════════ -->
 
-<h2 align="center">ðŸ•¹ &nbsp;THE HUNT â€” CONTRIBUTION ARCADE</h2>
+<h2 align="center">🕹 &nbsp;THE HUNT — CONTRIBUTION ARCADE</h2>
 
 <p align="center"><i>My contribution grid, regenerated automatically.</i></p>
 
-<h3 align="center">ðŸ &nbsp;Snake</h3>
+<h3 align="center">🐍 &nbsp;Snake</h3>
 
 <p align="center">
   <picture>
@@ -308,9 +308,9 @@ From building Tamil-first language technology to experimenting with personalized
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CODE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══════════════════════ CODE ═══════════════════════ -->
 
-<h2 align="center">ðŸ§¬ &nbsp;THE CODE</h2>
+<h2 align="center">🧬 &nbsp;THE CODE</h2>
 
 <p align="center">
   <img src="./assets/cards/quote.svg" width="100%" alt="Quote of the day" />
@@ -321,7 +321,7 @@ From building Tamil-first language technology to experimenting with personalized
 </p>
 
 <p align="center">
-  <i>â­ Building intelligent systems that solve meaningful real-world problems.</i>
+  <i>⭐ Building intelligent systems that solve meaningful real-world problems.</i>
 </p>
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />

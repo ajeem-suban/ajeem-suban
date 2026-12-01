@@ -575,6 +575,57 @@ def render_quote() -> None:
     save_svg("quote.svg", s + svg_end())
 
 
+def render_activity_timeline(days: list[dict]) -> None:
+    """Generate activity-timeline.svg showing trailing 30-day contribution velocity."""
+    recent = sorted(days, key=lambda x: x["date"])[-30:]
+    width, height = 900, 230
+    left, right, top, bottom = 52, 876, 72, 190
+    chart_w = right - left
+    chart_h = bottom - top
+
+    s = svg_start("ACTIVITY TIMELINE // COMMITS OVER TIME", "Daily contribution velocity • trailing 30 days", width, height)
+    if not recent:
+        s += txt(22, 115, "No daily contribution data available.", 11, MUTED)
+        save_svg("activity-timeline.svg", s + svg_end())
+        return
+
+    vals = [int(d["contributionCount"]) for d in recent]
+    maximum = max(vals, default=1) or 1
+
+    # Horizontal reference gridlines
+    for frac in (0.0, 0.5, 1.0):
+        gy = bottom - frac * chart_h
+        label = int(round(frac * maximum))
+        s += f'<line x1="{left}" y1="{gy:.1f}" x2="{right}" y2="{gy:.1f}" stroke="{GRID}" stroke-width="1" stroke-dasharray="3 3"/>'
+        s += txt(18, gy + 3, label, 9, MUTED, "400", "monospace")
+
+    step = chart_w / max(1, len(recent) - 1)
+    points: list[tuple[float, float, int, str]] = []
+    for i, item in enumerate(recent):
+        px = left + i * step
+        val = int(item["contributionCount"])
+        py = bottom - (val / maximum) * chart_h
+        points.append((px, py, val, item["date"]))
+
+    poly = " ".join(f"{px:.1f},{py:.1f}" for px, py, _, _ in points)
+    area_path = f"M {points[0][0]:.1f},{points[0][1]:.1f} " + " ".join(
+        f"L {px:.1f},{py:.1f}" for px, py, _, _ in points[1:]
+    ) + f" L {points[-1][0]:.1f},{bottom} L {points[0][0]:.1f},{bottom} Z"
+
+    s += f'<path d="{area_path}" fill="{RED}" opacity="0.16"/>'
+    s += f'<polyline points="{poly}" fill="none" stroke="{RED}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
+
+    for i, (px, py, val, raw_date) in enumerate(points):
+        dot_color = "#FF4C4C" if val > 0 else GRID
+        radius = "3.5" if val > 0 else "2.2"
+        s += f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{radius}" fill="{dot_color}"/>'
+        if i % 5 == 0 or i == len(points) - 1:
+            short_date = date.fromisoformat(raw_date).strftime("%b %d").upper()
+            s += txt(px - 16, 210, short_date, 8, MUTED, "400", "monospace")
+
+    save_svg("activity-timeline.svg", s + svg_end())
+
+
 def build_readme_tables(user: dict, days: list[dict], repos: list[dict]) -> str:
     """Build the Markdown tables block for README.md from real GitHub data."""
     c = user["contributionsCollection"]
@@ -678,6 +729,7 @@ def main() -> int:
     upstream = fetch_upstream(OWNER, token)
     render_upstream(upstream)
     render_quote()
+    render_activity_timeline(days)
 
     c = user["contributionsCollection"]
     top_langs, _, total_bytes = compute_languages(repos)

@@ -1,0 +1,52 @@
+{
+  "login": "ajeem-suban",
+  "generated_at": "2026-12-01T14:07:29.275959+00:00",
+  "contributions": 234,
+  "public_repositories": 13,
+  "source_repositories": 13,
+  "forked_repositories": 0,
+  "stars_earned": 28,
+  "forks_of_work": 0,
+  "followers": 4,
+  "current_streak_days": 0,
+  "longest_streak_days": 3,
+  "active_days": 54,
+  "contribution_mix": {
+    "commits": 214,
+    "pull_requests": 6,
+    "issues": 0,
+    "repositories_created": 13
+  },
+  "top_languages": [
+    {
+      "name": "Python",
+      "bytes": 1016651,
+      "percent": 57.91
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 324995,
+      "percent": 18.51
+    },
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 256803,
+      "percent": 14.63
+    },
+    {
+      "name": "HTML",
+      "bytes": 94879,
+      "percent": 5.4
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 33348,
+      "percent": 1.9
+    },
+    {
+      "name": "CSS",
+      "bytes": 27030,
+      "percent": 1.54
+    }
+  ]
+}

@@ -36,7 +36,7 @@
 
 <h2 align="center">ðŸ©¸ &nbsp;CASE FILE #001 â€” THE DEVELOPER</h2>
 
-<img align="right" src="./assets/about.webp" width="215" alt="AI development archive" />
+<img align="right" src="./assets/profile-photo.png" width="215" alt="AJEEM.S profile photo" />
 
 **Subject:** AJEEM.S &nbsp;Â·&nbsp; **Status:** `BUILDING`
 
@@ -143,44 +143,66 @@ From building Tamil-first language technology to experimenting with personalized
 
 <!-- DATA-TABLES:START -->
 
-**Profile:** `ajeem-suban` Â· **Source:** GitHub API
+**Profile:** `ajeem-suban` · **Source:** GitHub GraphQL API
 
 #### Repositories
 
 | Metric | Count |
 | :-- | --: |
-| Public repositories | To be synchronized |
-| Source repositories | To be synchronized |
-| Forked repositories | To be synchronized |
-| Stars earned | To be synchronized |
-| Followers | To be synchronized |
+| Public repositories | 13 |
+| Source repositories | 13 |
+| Forked repositories | 0 |
+| Stars earned | 28 |
+| Followers | 4 |
 
 #### Contributions per month
 
-| Metric | Value |
+| Month | Contributions |
 | :-- | --: |
-| Monthly contributions | To be synchronized |
+| Jan 2026 | 0 |
+| Feb 2026 | 0 |
+| Mar 2026 | 24 |
+| Apr 2026 | 19 |
+| May 2026 | 2 |
+| Jun 2026 | 31 |
+| Jul 2026 | 33 |
+| Aug 2026 | 26 |
+| Sep 2026 | 32 |
+| Oct 2026 | 33 |
+| Nov 2026 | 34 |
+| Dec 2026 | 0 |
 
 #### Contributions by weekday
 
 | Day | Contributions |
 | :-- | --: |
-| To be synchronized | â€” |
+| Sun | 31 |
+| Mon | 48 |
+| Tue | 48 |
+| Wed | 17 |
+| Thu | 7 |
+| Fri | 43 |
+| Sat | 40 |
 
 #### Contribution mix
 
 | Type | Count |
 | :-- | --: |
-| Commits | â€” |
-| Pull Requests | â€” |
-| Issues | â€” |
-| Repositories created | â€” |
+| Commits | 214 |
+| Pull Requests | 6 |
+| Issues | 0 |
+| Repositories created | 13 |
 
 #### Languages
 
 | Language | Distribution |
 | :-- | --: |
-| To be synchronized | â€” |
+| Python | 57.9% |
+| TypeScript | 18.5% |
+| Jupyter Notebook | 14.6% |
+| HTML | 5.4% |
+| JavaScript | 1.9% |
+| CSS | 1.5% |
 
 #### Projects
 
@@ -270,47 +292,19 @@ From building Tamil-first language technology to experimenting with personalized
 
 <h2 align="center">ðŸ•¹ &nbsp;THE HUNT â€” CONTRIBUTION ARCADE</h2>
 
-<p align="center"><i>My contribution grid, played four different ways. Regenerated automatically.</i></p>
+<p align="center"><i>My contribution grid, regenerated automatically.</i></p>
 
 <h3 align="center">ðŸ &nbsp;Snake</h3>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/snake.svg">
-    <img src="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/snake-dark.svg" alt="Snake contribution graph" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/github-contribution-grid-snake-dark.svg" alt="Snake contribution graph" width="100%">
   </picture>
 </p>
 
-<h3 align="center">ðŸ‘» &nbsp;Pac-Man</h3>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution graph" width="100%">
-  </picture>
-</p>
-
-<h3 align="center">ðŸ§± &nbsp;Breakout</h3>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/breakout-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/breakout-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/breakout-contribution-graph-dark.svg" alt="Breakout contribution graph" width="100%">
-  </picture>
-</p>
-
-<h3 align="center">ðŸš€ &nbsp;Galaga</h3>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/galaga-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/galaga-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/ajeem-suban/ajeem-suban/output/galaga-contribution-graph-dark.svg" alt="Galaga contribution graph" width="100%">
-  </picture>
-</p>
+<!-- Pac-Man, Breakout, and Galaga contribution graphs are disabled until their generator workflows are configured on the output branch. -->
 
 <img src="./assets/cards/rule.svg" width="100%" alt="" />
 

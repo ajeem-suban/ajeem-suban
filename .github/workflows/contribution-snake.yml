@@ -1,4 +1,3 @@
-
 name: Generate contribution snake
 
 on:
@@ -9,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Generate contribution snake

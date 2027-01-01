@@ -159,7 +159,6 @@ From building Tamil-first language technology to experimenting with personalized
 
 | Month | Contributions |
 | :-- | --: |
-| Jan 2026 | 0 |
 | Feb 2026 | 0 |
 | Mar 2026 | 24 |
 | Apr 2026 | 19 |
@@ -171,6 +170,7 @@ From building Tamil-first language technology to experimenting with personalized
 | Oct 2026 | 33 |
 | Nov 2026 | 34 |
 | Dec 2026 | 29 |
+| Jan 2027 | 0 |
 
 #### Contributions by weekday
 
